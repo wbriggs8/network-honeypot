@@ -8,7 +8,11 @@ Plans to train a ML model to identify the traffic and acts on it similar to an I
 Start with HTTP honeypot and later transition to track SSH traffic once I'm more skilled
 
 ## Progress:
-Created and configured socket as a server, used local host port 127.0.0.1 and a free port (2222)
-Binded opened socket to the host and port and configured it to listen on the port and accept the traffic
+Created and configured socket as a server and a socket as a client, used local host port 127.0.0.1 and a free port (2222)
+configured server/socket to accept IPv4 TCP traffic from the client
+utilized server/socket to listen and accept traffic, reads and writes up to 1024 bytes from a TCP stream
+once it is empty, the connection ends and the server/socket is closed
+![alt text](image.png)
+base connection
 
 Keep learning the socket library as I go 
