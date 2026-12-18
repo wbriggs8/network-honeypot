@@ -13,9 +13,9 @@ configured server/socket to accept IPv4 TCP traffic from the client
 utilized server/socket to listen and accept traffic, reads and writes up to 1024 bytes from a TCP stream
 once it is empty, the connection ends and the server/socket is closed
 
-![alt text](image.png)
-![alt text](image-2.png)
-![alt text](image-1.png)
+![alt text](Images/image.png)
+![alt text](Images/image-2.png)
+![alt text](Images/image-1.png)
 base connection
 
 Keep learning the socket library as I go 
