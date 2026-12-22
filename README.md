@@ -1,11 +1,13 @@
 # IN PROGRESS
 
 ## Future Plans:
-Network honeypot using HTTP OR SSH connection all built using Python and containerized using Docker.
+Network honeypot built using Python and containerized using Docker.
+
+Honeypot simulates an exposed AWS-hosted Ollama / LLM inference server that leaks fake AWS credentials
 
 Plans to train a ML model to identify the traffic and acts on it similar to an IPS + IDS or GuardDuty + Lambda type of function.
 
-Start with HTTP honeypot and later transition to track SSH traffic once I'm more skilled
+
 
 ## Progress:
 Created and configured socket as a server and a socket as a client, used local host port 127.0.0.1 and a free port (2222)

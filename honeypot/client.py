@@ -5,7 +5,8 @@ PORT = 2222
 
 with socket.socket(socket.AF_INET, socket.SOCK_STREAM) as client:
     client.connect((HOST, PORT))
-    client.sendall(b"Testing Testing") # - turns message into bytes because it only transmits raw bytes, not unicode
+    client.sendall(b"Hello honeypot") # - turns message into bytes because it only transmits raw bytes, not unicode
+
     data = client.recv(1024)
 
 print("Recieved", repr(data))
