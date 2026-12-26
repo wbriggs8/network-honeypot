@@ -16,7 +16,7 @@ with socket.socket(socket.AF_INET, socket.SOCK_STREAM) as server:
                 print(f"Connected at {addr}")
                 while True:
                     data = conn.recv(1024) # how many bytes do I want read at a time goes back to question below
-                    conn.settimeout(5.0)
+                    server.settimeout(5.0)
                     print(f"Received {len(data)} bytes: {repr(data)}")
                     if not data: break
                     # gives me up to 1024 bytes currently available from the TCP stream
