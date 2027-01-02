@@ -10,10 +10,10 @@ Plans to train a ML model to identify the traffic and acts on it similar to an I
 
 
 ## Progress:
-What the project is right now:
+# What the project is right now:
 A local TCP server that accepts a client connection, receives and then echoes data, observes the connections behavior, enforces inactivity handling and disconnects after a certain passed inactivity threshold, measures connection duration, and exposes basic telemetry data in the terminal. The actual detection-engine architecture comes next in the future
 
-Not implemented yet: 
+# Not implemented yet: 
 Docker isolation • structured JSON logging • detection engine/rules • concurrency • AWS deployment • anomaly detection
 ![alt text](Images/image-3.png)
 
