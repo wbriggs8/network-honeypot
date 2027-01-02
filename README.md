@@ -16,7 +16,7 @@ A local TCP server that accepts a client connection, receives and then echoes da
 # Not implemented yet: 
 Docker isolation • structured JSON logging • detection engine/rules • concurrency • AWS deployment • anomaly detection
 ![alt text](Images/image-3.png)
-
+# Notes
 Created and configured socket as a server and a socket as a client, used local host port 127.0.0.1 and a free port (2222)
 configured server/socket to accept IPv4 TCP traffic from the client
 utilized server/socket to listen and accept traffic, reads and writes up to 1024 bytes from a TCP stream
