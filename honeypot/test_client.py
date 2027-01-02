@@ -7,8 +7,10 @@ PORT = 2222
 with socket.socket(socket.AF_INET, socket.SOCK_STREAM) as client:
     client.connect((HOST, PORT))
 
-    print("Connected")
+    for i in range(4):
+        time.sleep(5)
 
-    time.sleep(15)
+        client.sendall(b"Testing")
+        data = client.recv(1024)
 
-    print("Closing")
+        print(f"Received: {data}")
