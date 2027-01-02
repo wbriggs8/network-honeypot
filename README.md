@@ -18,6 +18,7 @@ Docker isolation • structured JSON logging • detection engine/rules • conc
 
 # Architecture 
 ![alt text](Images/image-3.png)
+
 # Notes
 Created and configured socket as a server and a socket as a client, used local host port 127.0.0.1 and a free port (2222)
 configured server/socket to accept IPv4 TCP traffic from the client
