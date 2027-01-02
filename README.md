@@ -10,6 +10,13 @@ Plans to train a ML model to identify the traffic and acts on it similar to an I
 
 
 ## Progress:
+What the project is right now:
+A local TCP server that accepts a client connection, receives and then echoes data, observes the connections behavior, enforces inactivity handling and disconnects after a certain passed inactivity threshold, measures connection duration, and exposes basic telemetry data in the terminal. The actual detection-engine architecture comes next in the future
+
+Not implemented yet: 
+Docker isolation • structured JSON logging • detection engine/rules • concurrency • AWS deployment • anomaly detection
+![alt text](Images/image-3.png)
+
 Created and configured socket as a server and a socket as a client, used local host port 127.0.0.1 and a free port (2222)
 configured server/socket to accept IPv4 TCP traffic from the client
 utilized server/socket to listen and accept traffic, reads and writes up to 1024 bytes from a TCP stream
@@ -21,7 +28,6 @@ Added features that tests the time the client connects, the time the client disc
 
 Next step is message framing: Delimiter-based framing vs Length-prefix framing vs Fixed-length framing
 ![alt text](Images/timeout_duration.png)
-![alt text](Images/image.png)
 ![alt text](Images/image-2.png)
 ![alt text](Images/image-1.png)
 base connection
